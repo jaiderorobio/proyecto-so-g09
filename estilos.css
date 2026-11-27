@@ -247,3 +247,63 @@ hr {
     font-size: 19px;
   }
 }
+/* CORRECCIÓN DEL ENCABEZADO */
+
+.page-header {
+  background: linear-gradient(
+    120deg,
+    #2763a5 0%,
+    #168d9b 60%,
+    #b83e64 100%
+  ) !important;
+
+  padding: 55px 20px !important;
+  text-align: center;
+}
+
+/* Quitar el recuadro oscuro del título superior */
+
+.page-header h1,
+.page-header .project-name {
+  background: transparent !important;
+  box-shadow: none !important;
+  border: none !important;
+  padding: 0 !important;
+  margin: 0 auto 15px !important;
+  color: #ffffff !important;
+  border-radius: 0 !important;
+}
+
+/* Quitar la etiqueta del título superior */
+
+.page-header h1::before {
+  display: none !important;
+}
+
+/* Corregir el subtítulo */
+
+.page-header h2,
+.page-header .project-tagline {
+  background: transparent !important;
+  border: none !important;
+  padding: 0 !important;
+  margin: 10px auto 25px !important;
+  color: #eafaff !important;
+}
+
+/* Mejorar el botón de GitHub */
+
+.page-header .btn {
+  background: rgba(255, 255, 255, 0.16) !important;
+  border: 1px solid rgba(255, 255, 255, 0.55) !important;
+  border-radius: 10px !important;
+  color: #ffffff !important;
+  padding: 12px 25px !important;
+}
+
+/* Título principal dentro del documento */
+
+.main-content h1 {
+  background: linear-gradient(120deg, #2763a5, #168d9b) !important;
+  color: white !important;
+}
