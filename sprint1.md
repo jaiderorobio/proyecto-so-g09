@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="estilos.css">
+
 # Sprint 1 — Instalación y configuración de máquinas virtuales
 
 **Estudiante:** Jaider Stiven Valencia Orobio  
