@@ -1,0 +1,183 @@
+/* PROYECTO SISTEMAS OPERATIVOS — GRUPO 09 */
+
+:root {
+  --azul: #101d35;
+  --azul-claro: #193554;
+  --rojo: #ba304d;
+  --turquesa: #18a8b1;
+  --texto: #26354a;
+  --fondo: #f1f4f9;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--fondo) !important;
+  color: var(--texto);
+  font-family: "Segoe UI", Arial, sans-serif !important;
+  line-height: 1.75;
+}
+
+/* Encabezado del tema de GitHub Pages */
+.page-header {
+  background: linear-gradient(
+    125deg,
+    #101d35 0%,
+    #193554 55%,
+    #642d50 100%
+  ) !important;
+}
+
+/* Títulos principales */
+h1 {
+  background: linear-gradient(125deg, #101d35, #244465);
+  color: white !important;
+  padding: 38px 32px;
+  border-radius: 18px;
+  font-weight: 750;
+  letter-spacing: -0.5px;
+  box-shadow: 0 12px 30px rgba(16, 29, 53, 0.18);
+}
+
+h1::before {
+  content: "SO / GRUPO 09";
+  display: block;
+  width: fit-content;
+  margin-bottom: 15px;
+  padding: 5px 13px;
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 30px;
+  color: #b9f2f3;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+/* Títulos de secciones */
+h2 {
+  color: var(--azul) !important;
+  border-left: 5px solid var(--rojo);
+  border-bottom: 1px solid #e1e7ef;
+  padding: 10px 15px;
+  margin-top: 40px;
+  font-weight: 700;
+}
+
+h3 {
+  color: #176c82 !important;
+  margin-top: 30px;
+}
+
+/* Párrafos */
+p {
+  line-height: 1.85;
+}
+
+/* Tablas */
+table {
+  display: table;
+  width: 100%;
+  max-width: 100%;
+  margin: 25px 0;
+  border-collapse: collapse;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 5px 20px rgba(16, 29, 53, 0.08);
+}
+
+table th {
+  background: var(--azul) !important;
+  color: white !important;
+  padding: 13px 16px;
+  text-align: left;
+}
+
+table td {
+  padding: 12px 16px;
+  border-bottom: 1px solid #e5eaf1;
+}
+
+table tr:nth-child(even) td {
+  background: #f0f5fa;
+}
+
+/* Capturas del proyecto */
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 24px auto;
+  border-radius: 12px;
+  border: 1px solid #e0e7ef;
+  box-shadow: 0 10px 30px rgba(16, 29, 53, 0.14);
+}
+
+/* Enlaces */
+a {
+  color: #087a92;
+  font-weight: 600;
+}
+
+a:hover {
+  color: var(--rojo);
+}
+
+/* Botón para entrar al Sprint 1 */
+a[href$="sprint1.html"] {
+  display: inline-block;
+  background: linear-gradient(110deg, var(--rojo), #8a2850);
+  color: white !important;
+  padding: 14px 25px;
+  border-radius: 10px;
+  text-decoration: none;
+  box-shadow: 0 6px 16px rgba(186, 48, 77, 0.2);
+}
+
+a[href$="sprint1.html"]:hover {
+  background: var(--azul);
+  transform: translateY(-2px);
+}
+
+/* Comandos de Linux */
+pre {
+  background: #101d35 !important;
+  color: #e6f4ff !important;
+  padding: 18px;
+  border-radius: 12px;
+  overflow-x: auto;
+}
+
+pre code {
+  color: #e6f4ff !important;
+}
+
+/* Separadores */
+hr {
+  border: none;
+  border-top: 1px solid #dce3ec;
+  margin: 36px 0;
+}
+
+/* Adaptación a celulares */
+@media (max-width: 700px) {
+  h1 {
+    padding: 25px 18px;
+    font-size: 27px;
+  }
+
+  h2 {
+    font-size: 22px;
+  }
+
+  table {
+    font-size: 13px;
+  }
+
+  table th,
+  table td {
+    padding: 9px;
+  }
+}
