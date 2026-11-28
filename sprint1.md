@@ -295,9 +295,12 @@ Así puedo recuperar el estado que guardé sin tener que instalar todo nuevament
 
 ## Video de demostración
 
-**Duración:** 3 minutos.
+En este video muestro la instalación y configuración de
+Manjaro Linux y Ubuntu Server, la verificación de particiones,
+las pruebas de conectividad mediante ping y SSH, y las
+instantáneas de seguridad creadas en VirtualBox.
 
-**Enlace:** [PENDIENTE DE AGREGAR]
+🎥 [Ver video de demostración del Sprint 1](https://youtu.be/X_8JBL4QowY)
 
 En el video mostraré las dos máquinas virtuales, las particiones, los programas instalados, las pruebas de red, la conexión SSH y las instantáneas.
 
