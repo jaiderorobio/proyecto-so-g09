@@ -317,7 +317,6 @@ y las instantáneas de seguridad creadas en VirtualBox.
   allowfullscreen>
 </iframe>
 
-En el video mostraré las dos máquinas virtuales, las particiones, los programas instalados, las pruebas de red, la conexión SSH y las instantáneas.
 
 ---
 
