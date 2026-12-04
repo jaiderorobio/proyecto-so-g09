@@ -1,3 +1,4 @@
+
 <link rel="stylesheet" href="estilos.css">
 
 # Sprint 1 — Instalación y configuración de máquinas virtuales
@@ -5,7 +6,8 @@
 **Estudiante:** Jaider Stiven Valencia Orobio  
 **Grupo:** 09  
 **Código:** YD09-6DBT  
-**Fecha:** 27 de noviembre de 2026  
+**Fecha de entrega inicial:** 27 de noviembre de 2026  
+**Actualización de evidencias:** 3 y 4 de diciembre de 2026  
 
 [Volver al inicio](index.html) | [Repositorio del proyecto](https://github.com/jaiderorobio/proyecto-so-g09)
 
@@ -18,6 +20,8 @@ En este Sprint 1 instalé dos sistemas operativos en Oracle VirtualBox: Manjaro 
 Durante el trabajo configuré las máquinas virtuales, dividí los discos en particiones, instalé los programas necesarios y preparé la red para que las dos máquinas se pudieran comunicar.
 
 También hice pruebas con ping y SSH para comprobar la conexión y guardé una instantánea de cada máquina.
+
+Después de recibir la retroalimentación del profesor, realicé nuevas comprobaciones para completar las evidencias que faltaban.
 
 ---
 
@@ -41,6 +45,14 @@ Primero creé la máquina virtual en VirtualBox y configuré la memoria RAM, los
 Después instalé Manjaro Linux. Durante la instalación dividí manualmente el disco en tres particiones: una para el sistema operativo, otra para swap y otra para mis archivos personales.
 
 ![Particiones de Manjaro](grafico/01-manjaro-particiones.png)
+
+### Justificación de las particiones
+
+| Partición | Tamaño | Mi justificación |
+|---|---|---|
+| `/` | 20 GB | Dejé este espacio para instalar Manjaro, los navegadores, los editores y los demás archivos del sistema. |
+| `swap` | 3 GB | Reservé este espacio para apoyar la memoria RAM cuando el sistema lo necesite. |
+| `/home` | 12 GB | Separé este espacio para guardar mis archivos y configuraciones personales. |
 
 ### Navegadores instalados
 
@@ -69,17 +81,46 @@ Con ellos revisé el usuario, el nombre del equipo, el código del grupo y la fe
 
 ![Código y fecha de Manjaro](grafico/04-manjaro-codigo-fecha.png)
 
-### Verificación de las particiones
+### Verificación de particiones — Evidencias corregidas
 
-Después ejecuté:
+Para completar las evidencias solicitadas, repetí los comandos mostrando la fecha y el prompt `jaider@g09-grafica`.
+
+#### Comando lsblk -f
 
 ```bash
+date
 lsblk -f
+```
+
+Este comando muestra las particiones, los sistemas de archivos y sus puntos de montaje.
+
+En el resultado se pueden observar las particiones correspondientes a `/`, `swap` y `/home`.
+
+![Manjaro - lsblk con fecha](grafico/31-manjaro-lsblk-fecha.png)
+
+#### Comando df -h
+
+```bash
+date
 df -h
+```
+
+Con este comando revisé el espacio total, utilizado y disponible de las particiones.
+
+![Manjaro - df con fecha](grafico/32-manjaro-df-fecha.png)
+
+#### Comando cat /etc/fstab
+
+```bash
+date
 cat /etc/fstab
 ```
 
-Con estos comandos pude revisar cómo habían quedado las particiones del disco.
+Este comando permite revisar la configuración de montaje de las particiones del sistema.
+
+![Manjaro - fstab con fecha](grafico/33-manjaro-fstab-fecha.png)
+
+Las tres capturas muestran el usuario, el nombre de la máquina, la fecha y los resultados de los comandos.
 
 ---
 
@@ -106,25 +147,115 @@ Durante la instalación hice las particiones manualmente. En este caso utilicé 
 
 ![Particiones de Ubuntu](consola/12-ubuntu-particiones.png)
 
-### Herramientas instaladas
+### Justificación de las particiones
 
-Después instalé las herramientas que necesitaba para trabajar desde la terminal.
+| Partición | Tamaño aproximado | Mi justificación |
+|---|---|---|
+| `/` | 12 GB | Asigné este espacio para instalar Ubuntu Server y guardar los archivos principales del sistema. |
+| `swap` | 2 GB | Dejé este espacio para apoyar la memoria RAM cuando sea necesario. |
+| `/home` | 7 GB | Reservé esta parte del disco para los archivos personales del usuario. |
+| `/var` | 4 GB | Separé este espacio para los registros y otros archivos que el servidor va generando. |
 
-Utilicé este comando:
+### Verificación de particiones
+
+Para comprobar cómo quedó dividido el disco ejecuté:
+
+```bash
+lsblk -f
+df -h
+cat /etc/fstab
+```
+
+#### Particiones del disco
+
+![Particiones verificadas en Ubuntu](consola/14-ubuntu-lsblk.png)
+
+#### Espacio disponible
+
+![Ubuntu - df h](consola/15-ubuntu-df-h.png)
+
+#### Configuración de montaje
+
+![Ubuntu - fstab](consola/16-ubuntu-fstab.png)
+
+### Instalación de herramientas
+
+Después instalé las herramientas necesarias para trabajar desde la terminal.
+
+Utilicé el comando:
 
 ```bash
 sudo apt install -y make rsync curl git wget
 ```
 
-Luego comprobé que las herramientas se hubieran instalado.
+![Instalación de herramientas](consola/17-ubuntu-herramientas.png.png)
 
-![Herramientas de Ubuntu](consola/17-ubuntu-herramientas.png.png)
+### Verificación de las cinco herramientas — Evidencias corregidas
+
+Después de recibir la retroalimentación, comprobé las versiones de las cinco herramientas para demostrar que estaban instaladas.
+
+En cada captura se muestra la fecha, el usuario y el resultado correspondiente.
+
+#### 1. GNU Make
+
+```bash
+date
+make --version
+```
+
+**Versión comprobada:** GNU Make 4.4.1.
+
+![Ubuntu - GNU Make](consola/34-ubuntu-make-version.png)
+
+#### 2. Rsync
+
+```bash
+date
+rsync --version
+```
+
+**Versión comprobada:** rsync 3.4.1.
+
+![Ubuntu - Rsync](consola/35-ubuntu-rsync-version.png)
+
+#### 3. Curl
+
+```bash
+date
+curl --version
+```
+
+**Versión comprobada:** curl 8.18.0.
+
+![Ubuntu - Curl](consola/36-ubuntu-curl-version.png)
+
+#### 4. Git
+
+```bash
+date
+git --version
+```
+
+**Versión comprobada:** Git 2.53.0.
+
+![Ubuntu - Git](consola/37-ubuntu-git-version.png)
+
+#### 5. Wget
+
+```bash
+date
+wget --version
+```
+
+**Versión comprobada:** GNU Wget 1.25.0.
+
+![Ubuntu - Wget](consola/38-ubuntu-wget-version.png)
+
+Con estas pruebas comprobé las cinco herramientas mediante sus comandos de versión.
 
 ### Verificación del usuario, código y fecha
 
 También creé el archivo con el código del grupo y revisé los datos del sistema.
-
-Los comandos fueron:
 
 ```bash
 whoami
@@ -133,7 +264,7 @@ cat ~/codigo_sprint1.txt
 date
 ```
 
-El código que verifiqué fue:
+El código verificado fue:
 
 ```text
 YD09-6DBT
@@ -141,70 +272,13 @@ YD09-6DBT
 
 ![Código y fecha de Ubuntu](consola/18-ubuntu-codigo-fecha.png)
 
-### Verificación de particiones
-
-Para revisar las particiones ejecuté:
-
-```bash
-lsblk -f
-df -h
-cat /etc/fstab
-```
-
-Así comprobé cómo estaba dividido el disco de Ubuntu Server.
-
 ---
 
-## Punto 3. Justificación del tamaño de las particiones
-
-### Particiones de Manjaro
-
-En Manjaro utilicé un disco de 35 GB y lo dividí en tres particiones.
-
-| Partición | Tamaño | Justificación de referencia |
-|---|---|---|
-| `/` | 20 GB | Dejé este espacio para instalar Manjaro, los navegadores, los editores y los demás archivos del sistema. |
-| `swap` | 3 GB | Reservé este espacio para apoyar la memoria RAM cuando el sistema lo necesite. |
-| `/home` | 12 GB | Separé este espacio para guardar mis archivos y configuraciones personales. |
-
-Para revisar las particiones utilicé:
-
-```bash
-lsblk -f
-df -h
-cat /etc/fstab
-```
-
-![Particiones de Manjaro verificadas](grafico/05-manjaro-particiones-lsblk.png)
-
-### Particiones de Ubuntu Server
-
-En Ubuntu Server utilicé un disco de 25 GB y lo dividí en cuatro particiones.
-
-| Partición | Tamaño aproximado | Justificación de referencia |
-|---|---|---|
-| `/` | 12 GB | Asigné este espacio para instalar Ubuntu Server y guardar los archivos principales del sistema. |
-| `swap` | 2 GB | Dejé este espacio para apoyar la memoria RAM cuando sea necesario. |
-| `/home` | 7 GB | Reservé esta parte del disco para los archivos personales del usuario. |
-| `/var` | 4 GB | Separé este espacio para los registros y otros archivos que el servidor va generando. |
-
-Para comprobar las particiones ejecuté:
-
-```bash
-lsblk -f
-df -h
-cat /etc/fstab
-```
-
-![Particiones de Ubuntu verificadas](consola/14-ubuntu-lsblk.png)
-
----
-
-## Punto 4. Configuración de red y conexión SSH
+## Punto 3. Configuración de red
 
 ### Configuración de los adaptadores
 
-Para que las máquinas pudieran conectarse entre ellas configuré dos adaptadores de red en VirtualBox.
+Para que las máquinas pudieran comunicarse configuré dos adaptadores de red en VirtualBox.
 
 - **Adaptador 1:** NAT, para tener conexión a Internet.
 - **Adaptador 2:** Solo-anfitrión, para que Manjaro y Ubuntu se pudieran comunicar.
@@ -216,27 +290,69 @@ Para que las máquinas pudieran conectarse entre ellas configuré dos adaptadore
 | Manjaro | enp0s8 | 192.168.56.10/24 |
 | Ubuntu Server | enp0s8 | 192.168.56.20/24 |
 
-### Comprobación de la red
+### Verificación de la IP de Manjaro
 
-Primero revisé las direcciones IP con:
+En Manjaro ejecuté:
 
 ```bash
-ip -br addr
+date
+ip a
 ```
 
-Después, desde Manjaro, envié cuatro paquetes a Ubuntu con este comando:
+En la captura aparece la interfaz `enp0s8` con la dirección `192.168.56.10/24`.
+
+![Manjaro - ip a con fecha](grafico/41-manjaro-ip-a-fecha.png)
+
+### Verificación de la IP de Ubuntu
+
+En Ubuntu Server ejecuté:
 
 ```bash
+date
+ip a
+```
+
+En el resultado aparece la interfaz `enp0s8` con la dirección `192.168.56.20/24`.
+
+![Ubuntu - ip a con fecha](consola/39-ubuntu-ip-a-fecha.png)
+
+### Prueba de conexión de Manjaro hacia Ubuntu
+
+Desde Manjaro ejecuté:
+
+```bash
+date
 ping -c 4 192.168.56.20
 ```
 
-La prueba funcionó: se enviaron cuatro paquetes y se recibieron los cuatro, sin pérdida.
+Se enviaron cuatro paquetes y se recibieron los cuatro, sin pérdida.
 
-### Conexión por SSH
+![Ping de Manjaro hacia Ubuntu](grafico/40-manjaro-ping-ubuntu-fecha.png)
 
-Cuando comprobé que las máquinas se podían comunicar, hice la conexión SSH desde Manjaro hacia Ubuntu Server.
+### Prueba de conexión de Ubuntu hacia Manjaro
 
-Utilicé:
+Desde Ubuntu Server ejecuté:
+
+```bash
+date
+ping -c 4 192.168.56.10
+```
+
+Esta prueba también fue exitosa. Se enviaron cuatro paquetes y se recibieron los cuatro, con 0 % de pérdida.
+
+![Ping de Ubuntu hacia Manjaro](consola/42-ubuntu-ping-manjaro-fecha.png)
+
+Con estas pruebas confirmé que las dos máquinas se pueden comunicar por medio de la red configurada.
+
+---
+
+## Punto 4. Conexión SSH
+
+### Configuración y prueba
+
+Después de comprobar la comunicación por red, realicé una conexión SSH desde Manjaro hacia Ubuntu Server.
+
+Utilicé el comando:
 
 ```bash
 ssh jaider@192.168.56.20
@@ -253,19 +369,13 @@ cat ~/codigo_sprint1.txt
 date
 ```
 
-También probé la conexión en sentido contrario, desde Ubuntu hacia Manjaro, con:
+Con estos comandos confirmé que estaba conectado a `g09-consola` y que el código del grupo también aparecía dentro de la sesión SSH.
 
-```bash
-ping -c 4 192.168.56.10
-```
+### Evidencia de la conexión SSH
 
-Esta prueba también funcionó y no hubo pérdida de paquetes.
+![Conexión SSH entre Manjaro y Ubuntu](grafico/30-ssh-solo-anfitrion.png)
 
-Con estas pruebas confirmé que las dos máquinas estaban conectadas y que SSH funcionaba.
-
-### Evidencia de la conexión
-
-![Conexión SSH y ping](grafico/30-ssh-solo-anfitrion.png)
+La prueba confirmó que podía acceder a Ubuntu Server de forma remota desde Manjaro.
 
 ---
 
@@ -273,7 +383,7 @@ Con estas pruebas confirmé que las dos máquinas estaban conectadas y que SSH f
 
 Cuando terminé la instalación y la configuración inicial, guardé una instantánea de cada máquina virtual.
 
-A las dos instantáneas les puse el mismo nombre:
+A las dos les puse el mismo nombre:
 
 ```text
 instalacion-limpia
@@ -301,10 +411,7 @@ Así puedo recuperar el estado que guardé sin tener que instalar todo nuevament
 
 **Enlace:** [Ver video de demostración del Sprint 1](https://youtu.be/X_8JBL4QowY)
 
-En este video muestro las dos máquinas virtuales,
-las particiones configuradas, los programas instalados,
-las pruebas de conectividad mediante ping y SSH,
-y las instantáneas de seguridad creadas en VirtualBox.
+En este video muestro las dos máquinas virtuales, las particiones configuradas, los programas instalados, las pruebas de conectividad mediante ping y SSH, y las instantáneas creadas en VirtualBox.
 
 ### Reproducir video
 
@@ -316,7 +423,6 @@ y las instantáneas de seguridad creadas en VirtualBox.
   frameborder="0"
   allowfullscreen>
 </iframe>
-
 
 ---
 
@@ -339,7 +445,8 @@ Este trabajo me permitió practicar varios de los temas que hemos visto en la ma
 ## Declaración de uso de inteligencia artificial
 
 Para este proyecto utilicé ChatGPT como apoyo cuando tenía dudas sobre algunos comandos de Linux y sobre la configuración de las máquinas virtuales.
-las configuraciones y los comandos ejecutados corresponden a las actividades que realicé en VirtualBox.
+
+Las configuraciones y los comandos ejecutados corresponden a las actividades que realicé en VirtualBox.
 
 ---
 
