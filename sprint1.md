@@ -403,13 +403,14 @@ Así puedo recuperar el estado que guardé sin tener que instalar todo nuevament
 
 ---
 
+
 ## Video de demostración
 
-**Duración:** 6 minutos y 29 segundos.
+**Duración:** 3 minutos y 56 segundos.
 
 **Estudiante:** Jaider Stiven Valencia Orobio.
 
-**Enlace:** [Ver video de demostración del Sprint 1](https://youtu.be/UltmzfZfNbg)
+**Enlace:** [Ver video de demostración del Sprint 1](https://youtu.be/WmiXMkPlB4w)
 
 En este video muestro las dos máquinas virtuales, las particiones configuradas, los programas instalados, las pruebas de conectividad mediante ping y SSH, y las instantáneas creadas en VirtualBox.
 
@@ -418,13 +419,14 @@ En este video muestro las dos máquinas virtuales, las particiones configuradas,
 <iframe
   width="100%"
   height="400"
-  src="https://www.youtube.com/embed/UltmzfZfNbg"
+  src="https://www.youtube.com/embed/WmiXMkPlB4w"
   title="Sprint 1 - Sistemas Operativos - Grupo 09"
   frameborder="0"
   allowfullscreen>
 </iframe>
 
 ---
+
 
 ## Conclusión personal
 
