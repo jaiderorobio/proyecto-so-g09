@@ -1,4 +1,3 @@
-\<link rel="stylesheet" href="estilos.css">
 
 # Proyecto de Sistemas Operativos — Grupo 09
 
