@@ -1,8 +1,6 @@
 
 <link rel="stylesheet" href="estilos.css">
 
-# Proyecto de Sistemas Operativos
-
 ## Grupo 09 | Universidad del Valle - Sede Yumbo
 
 # Sprint 2 — Servicios: seguridad, scripts y Docker
