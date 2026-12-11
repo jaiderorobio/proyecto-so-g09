@@ -1,7 +1,6 @@
 
 <link rel="stylesheet" href="estilos.css">
 
-
 # Sprint 2 — Servicios: seguridad, scripts y Docker
 
 **Estudiante:** Jaider Stiven Valencia Orobio  
