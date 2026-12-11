@@ -1,3 +1,6 @@
+<link rel="stylesheet" href="estilos.css">
+
+
 # Proyecto de Sistemas Operativos
 
 ## Grupo 09 | Universidad del Valle - Sede Yumbo
