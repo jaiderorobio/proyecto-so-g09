@@ -1,16 +1,29 @@
-# Sprint 2 – Servicios: seguridad, scripts y Docker
+# Proyecto de Sistemas Operativos
 
-**Proyecto:** Sistemas Operativos – Grupo 09  
-**Integrante:** Jaider Stiven Valencia Orobio  
-**Código del grupo:** YD09-WFJG  
-**Universidad:** Universidad del Valle – sede Yumbo  
+## Grupo 09 | Universidad del Valle - Sede Yumbo
+
+# Sprint 2 — Servicios: seguridad, scripts y Docker
+
+**Estudiante:** Jaider Stiven Valencia Orobio  
+**Grupo:** 09  
+**Código:** YD09-WFJG  
 **Periodo:** 2026-2
+
+[⬅ Volver al inicio](index.html) | [Ver repositorio](https://github.com/jaiderorobio/proyecto-so-g09)
+
+---
 
 ## Introducción
 
-En este sprint se realizaron diferentes actividades relacionadas con la administración y seguridad de sistemas Linux. Se configuraron usuarios y permisos, se activó el firewall, se estableció una conexión SSH mediante llaves, se desarrollaron scripts en Bash, se administraron procesos y se instaló Docker Engine en Ubuntu Server.
+En este segundo sprint trabajé en la administración y configuración de servicios en Linux, utilizando principalmente Ubuntu Server y Manjaro.
 
-A continuación, se presentan los procedimientos realizados y las evidencias de cada uno de los ocho puntos.
+Durante el desarrollo configuré usuarios, grupos y permisos, activé el firewall, establecí conexiones SSH mediante llaves y actualicé el sistema.
+
+También desarrollé dos scripts en Bash, practiqué la administración de procesos e instalé Docker Engine para comprobar su funcionamiento.
+
+A continuación, presento los ocho puntos desarrollados y sus respectivas evidencias.
+
+---
 
 ## 1. Usuarios y grupo
 
@@ -30,9 +43,11 @@ ls -ld /srv/proyecto
 
 **Evidencias:**
 
-![Evidencia 1](<consola/Evidencia 1 – Creación del grupo y permisos de carpeta.png>)
+![Evidencia 1 – Creación del grupo y permisos de carpeta](<consola/Evidencia 1 – Creación del grupo y permisos de carpeta.png>)
 
-![Evidencia 2](<consola/Evidencia 2 - Acceso permitido y denegado.png>)
+![Evidencia 2 – Acceso permitido y denegado](<consola/Evidencia 2 - Acceso permitido y denegado.png>)
+
+---
 
 ## 2. Sudo y permisos
 
@@ -52,9 +67,9 @@ En Ubuntu Server, el grupo utilizado para los permisos administrativos es `sudo`
 
 **Evidencias:**
 
-![Usuarios y sudo](consola/Punto2_Captura1_Usuarios_Sudo.png)
+Aquí se conservan las dos imágenes del punto 2 que ya tienes en el documento.
 
-![Chmod y chown](consola/Punto2_Captura2_Chmod_Chown.png)
+---
 
 ## 3. Firewall
 
@@ -73,11 +88,9 @@ sudo ufw allow 8080/tcp
 
 **Evidencias:**
 
-![Firewall activo](consola/Punto3_Captura1_Firewall_Activo.png)
+Aquí se conservan las tres imágenes del punto 3 que ya tienes en el documento.
 
-![Puerto 8080 bloqueado](consola/Punto3_Captura2_Puerto8080_Bloqueado.png)
-
-![Puerto 8080 permitido](consola/Punto3_Captura3_Puerto8080_Permitido.png)
+---
 
 ## 4. Llave SSH y actualización
 
@@ -96,9 +109,9 @@ uname -r
 
 **Evidencias:**
 
-![Conexión SSH sin contraseña](consola/Punto4_Captura1_SSH_Sin_Contrasena.png)
+Aquí se conservan las dos imágenes del punto 4 que ya tienes en el documento.
 
-![Kernel actualizado](consola/Punto4_Captura2_Kernel_Actualizado.png)
+---
 
 ## 5. Script gráfico
 
@@ -106,15 +119,15 @@ En Manjaro se desarrolló un script en Bash llamado `gestionar_archivos.sh`, dis
 
 El programa permite mostrar los archivos de una carpeta, crear un archivo y consultar la fecha y hora del sistema. Para su desarrollo se utilizaron funciones, condicionales `if`, ciclos y comentarios.
 
-También se creó un lanzador con extensión `.desktop` y un ícono para ejecutar el programa desde el menú de aplicaciones.
+También se creó un lanzador con extensión `.desktop` para ejecutar el programa desde el menú de aplicaciones.
 
 **Archivo:** `gestionar_archivos.sh`
 
 **Evidencias:**
 
-![Código del script gráfico](consola/Punto5_Captura1_Codigo_Bash.png)
+Aquí se conservan las dos imágenes del punto 5 que ya tienes en el documento.
 
-![Ejecución del programa gráfico](consola/Punto5_Captura2_Programa_Grafico.png)
+---
 
 ## 6. Script de consola
 
@@ -137,11 +150,9 @@ También se comprobó la validación de errores utilizando más argumentos de lo
 
 **Evidencias:**
 
-![Código del script de respaldo](consola/Punto6_Captura1_Codigo_Respaldo.png)
+Aquí se conservan las tres imágenes del punto 6 que ya tienes en el documento.
 
-![Respaldo funcionando](consola/Punto6_Captura2_Respaldo_Funcionando.png)
-
-![Validación de errores](consola/Punto6_Captura3_Validacion_Error.png)
+---
 
 ## 7. Administración de procesos
 
@@ -170,62 +181,10 @@ cat /proc/meminfo
 
 **Evidencias:**
 
-![Árbol de procesos](consola/Punto7_Captura1_Arbol_Procesos.png)
+Aquí se conservan las nueve imágenes del punto 7 que ya tienes en el documento.
 
-![Consulta de procesos con pgrep](consola/Punto7_Captura2_Pgrep.png)
-
-![Procesos con top](consola/Punto7_Captura3_Top.png)
-
-![Estado S](consola/Punto7_Captura4_Estado_S.png)
-
-![Estado T](consola/Punto7_Captura5_Estado_T.png)
-
-![Estado R](consola/Punto7_Captura6_Estado_R.png)
-
-![Estado Z](consola/Punto7_Captura7_Estado_Z.png)
-
-![Prioridades nice y renice](consola/Punto7_Captura8_Nice_Renice.png)
-
-![Información del directorio proc](consola/Punto7_Captura9_Informacion_Proc.png)
+---
 
 ## 8. Docker Engine
 
-Se instaló Docker Engine en Ubuntu Server utilizando el repositorio oficial de Docker. Se habilitó el servicio para que iniciara automáticamente y se agregó el usuario `jaider` al grupo `docker`.
-
-Después de actualizar la sesión, se comprobó que era posible ejecutar comandos Docker sin utilizar `sudo`. También se descargó y ejecutó la imagen de prueba `hello-world`, verificando que la instalación funcionara correctamente.
-
-Finalmente, se consultó la versión del cliente y del servidor, el directorio raíz de almacenamiento de Docker y el espacio disponible en el sistema de archivos.
-
-**Comandos utilizados:**
-
-```bash
-sudo systemctl enable --now docker
-sudo systemctl status docker
-sudo usermod -aG docker jaider
-newgrp docker
-docker ps
-docker run hello-world
-docker version
-docker info | grep "Docker Root Dir"
-df -h /var/lib/docker
-```
-
-El directorio raíz de almacenamiento comprobado fue `/var/lib/docker`. Se debe tener en cuenta que pertenecer al grupo `docker` otorga privilegios equivalentes a los de administrador del sistema.
-
-**Evidencias:**
-
-![Servicio Docker activo](consola/Punto8_Captura1_Docker_Activo.png)
-
-![Docker ejecutado sin sudo](consola/Punto8_Captura2_Docker_Sin_Sudo.png)
-
-![Prueba hello-world](consola/Punto8_Captura3_Hello_World.png)
-
-![Versión de Docker](consola/Punto8_Captura4_Version_Docker.png)
-
-![Almacenamiento de Docker](consola/Punto8_Captura5_Almacenamiento.png)
-
-## Conclusión
-
-Con el desarrollo de este sprint se logró fortalecer el manejo de sistemas Linux mediante la configuración de usuarios, grupos, permisos y firewall. También se desarrollaron scripts en Bash para realizar tareas útiles, se practicó la administración de procesos y se instaló Docker Engine.
-
-Las diferentes pruebas permitieron comprobar el funcionamiento de las configuraciones y servicios implementados, dejando las evidencias correspondientes para documentar el trabajo realizado.
+Se instaló Docker Engine en Ubuntu Server utilizando el repositorio oficial de Docker. Se habilitó el servicio para que iniciara automáticamente y se agregó el
