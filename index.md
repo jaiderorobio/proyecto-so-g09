@@ -1,4 +1,4 @@
-<link rel="stylesheet" href="estilos.css">
+\<link rel="stylesheet" href="estilos.css">
 
 # Proyecto de Sistemas Operativos — Grupo 09
 
@@ -8,7 +8,7 @@
 **Asignatura:** Sistemas Operativos  
 **Estudiante:** Jaider Stiven Valencia Orobio  
 **Grupo:** 09  
-**Código:** YD09-6DBT  
+**Código:** YD09-6DBT
 
 ---
 
@@ -38,6 +38,18 @@ También configuré las particiones de los discos, instalé las herramientas nec
 ### Ver documentación del Sprint 1
 
 **[ENTRAR AL SPRINT 1](sprint1.html)**
+
+---
+
+## Sprint 2 — Servicios: seguridad, scripts y Docker
+
+En este sprint trabajé con usuarios y permisos, configuración del firewall, conexiones SSH, scripts en Bash, administración de procesos e instalación de Docker Engine.
+
+También realicé pruebas para comprobar el funcionamiento de los servicios y documenté los resultados mediante capturas de pantalla.
+
+### Ver documentación del Sprint 2
+
+**[ENTRAR AL SPRINT 2](sprint2.html)**
 
 ---
 
