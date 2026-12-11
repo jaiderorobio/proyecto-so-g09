@@ -9,7 +9,7 @@
 **Código:** YD09-WFJG  
 **Periodo:** 2026-2
 
-[⬅ Volver al inicio](index.html) | [Ver repositorio](https://github.com/jaiderorobio/proyecto-so-g09)
+[Volver al inicio](index.html) | [Ver repositorio](https://github.com/jaiderorobio/proyecto-so-g09)
 
 ---
 
