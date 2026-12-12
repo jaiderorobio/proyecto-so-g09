@@ -258,7 +258,16 @@ En este video muestro el desarrollo de los ocho puntos del Sprint 2, incluyendo 
 
 ### Reproducir video
 
-[Sprint 2 - Sistemas Operativos - Grupo 09](https://www.youtube.com/embed/opGzMmbgu3M)
+<iframe
+  width="100%"
+  height="400"
+  src="https://youtu.be/opGzMmbgu3M"
+  title="Sprint 1 - Sistemas Operativos - Grupo 09"
+  frameborder="0"
+  allowfullscreen>
+</iframe>
+
+---
 
 
 ## Conclusión
