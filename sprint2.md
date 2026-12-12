@@ -1,5 +1,4 @@
-
-<link rel="stylesheet" href="estilos.css">
+ <link rel="stylesheet" href="estilos.css">
 
 # Sprint 2 — Servicios: seguridad, scripts y Docker
 
@@ -42,9 +41,9 @@ ls -ld /srv/proyecto
 
 **Evidencias:**
 
-![Evidencia 1 – Creación del grupo y permisos de carpeta](<consola/Evidencia 1 – Creación del grupo y permisos de carpeta.png>)
+![Evidencia 1 - Creación del grupo y permisos de carpeta](<consola/Evidencia 1 – Creación del grupo y permisos de carpeta.png>)
 
-![Evidencia 2 – Acceso permitido y denegado](<consola/Evidencia 2 - Acceso permitido y denegado.png>)
+![Evidencia 2 - Acceso permitido y denegado](<consola/Evidencia 2 - Acceso permitido y denegado.png>)
 
 ---
 
@@ -66,7 +65,9 @@ En Ubuntu Server, el grupo utilizado para los permisos administrativos es `sudo`
 
 **Evidencias:**
 
-Aquí se conservan las dos imágenes del punto 2 que ya tienes en el documento.
+![Punto 2 - Usuarios y Sudo](<consola/Punto2_Captura1_Usuarios_Sudo.png>)
+
+![Punto 2 - Chmod y Chown](<consola/Punto2_Captura2_Chmod_Chown.png>)
 
 ---
 
@@ -87,103 +88,14 @@ sudo ufw allow 8080/tcp
 
 **Evidencias:**
 
-Aquí se conservan las tres imágenes del punto 3 que ya tienes en el documento.
+![Punto 3 - Firewall activo](<consola/Punto3_Captura1_Firewall_Activo.png>)
+
+![Punto 3 - Puerto 8080 bloqueado](<consola/Punto3_Captura2_Puerto8080_Bloqueado.png>)
+
+![Punto 3 - Puerto 8080 permitido](<consola/Punto3_Captura3_Puerto8080_Permitido.png>)
 
 ---
 
 ## 4. Llave SSH y actualización
 
-Se generó un par de llaves SSH desde la máquina virtual gráfica Manjaro. Después se copió la llave pública a Ubuntu Server y se comprobó que era posible establecer una conexión sin ingresar la contraseña. También se actualizaron los paquetes del sistema y se verificó la versión del kernel instalado.
-
-**Comandos utilizados:**
-
-```bash
-ssh-keygen -t ed25519 -C "jaider-g09"
-ssh-copy-id jaider@192.168.56.20
-ssh jaider@192.168.56.20
-sudo apt update
-sudo apt upgrade -y
-uname -r
-```
-
-**Evidencias:**
-
-Aquí se conservan las dos imágenes del punto 4 que ya tienes en el documento.
-
----
-
-## 5. Script gráfico
-
-En Manjaro se desarrolló un script en Bash llamado `gestionar_archivos.sh`, diseñado para gestionar archivos mediante un menú de opciones.
-
-El programa permite mostrar los archivos de una carpeta, crear un archivo y consultar la fecha y hora del sistema. Para su desarrollo se utilizaron funciones, condicionales `if`, ciclos y comentarios.
-
-También se creó un lanzador con extensión `.desktop` para ejecutar el programa desde el menú de aplicaciones.
-
-**Archivo:** `gestionar_archivos.sh`
-
-**Evidencias:**
-
-Aquí se conservan las dos imágenes del punto 5 que ya tienes en el documento.
-
----
-
-## 6. Script de consola
-
-En Ubuntu Server se desarrolló un script de Bash llamado `respaldo.sh`, cuya función es realizar copias de seguridad del directorio `/srv/proyecto`.
-
-El programa recibe un argumento opcional para asignar el nombre del respaldo, valida los argumentos ingresados, crea un archivo comprimido y muestra mensajes indicando si la operación se realizó correctamente. Cuando ocurre un error, devuelve un código de salida distinto de cero.
-
-**Archivo:** `respaldo.sh`
-
-**Comandos utilizados:**
-
-```bash
-bash -n /srv/proyecto/respaldo.sh
-chmod +x /srv/proyecto/respaldo.sh
-/srv/proyecto/respaldo.sh prueba_sprint2
-tar -tzf /tmp/respaldos/prueba_sprint2.tar.gz | head
-```
-
-También se comprobó la validación de errores utilizando más argumentos de los permitidos.
-
-**Evidencias:**
-
-Aquí se conservan las tres imágenes del punto 6 que ya tienes en el documento.
-
----
-
-## 7. Administración de procesos
-
-Se utilizaron diferentes comandos para consultar y administrar los procesos del sistema Linux.
-
-Se revisaron los procesos mediante `ps`, `top`, `pstree` y `pgrep`. También se realizaron pruebas de finalización de procesos con `kill` y `pkill`, y se modificó la prioridad de ejecución utilizando `nice` y `renice`.
-
-Además, se identificaron los estados de procesos R (ejecución), S (suspendible), T (detenido) y Z (zombi). Finalmente, se consultó información del sistema mediante el directorio `/proc`.
-
-**Comandos utilizados:**
-
-```bash
-ps aux
-top
-pstree -p
-pgrep -a sleep
-kill
-pkill
-nice
-renice
-ps -o pid,ppid,stat,cmd
-ls /proc
-cat /proc/cpuinfo
-cat /proc/meminfo
-```
-
-**Evidencias:**
-
-Aquí se conservan las nueve imágenes del punto 7 que ya tienes en el documento.
-
----
-
-## 8. Docker Engine
-
-Se instaló Docker Engine en Ubuntu Server utilizando el repositorio oficial de Docker. Se habilitó el servicio para que iniciara automáticamente y se agregó el
+Se generó un par de llaves SSH desde la máquina virtual gráfica Manjaro. Después se copió la llave pública a Ubuntu Server y se comprobó que era posible establecer una conexión sin ingresar la contraseña. También se actualizaron los paquetes del
