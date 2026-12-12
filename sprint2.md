@@ -7,7 +7,7 @@
 **Código:** YD09-WFJG  
 **Periodo:** 2026-2
 
-[⬅ Volver al inicio](index.html) | [Ver repositorio](https://github.com/jaiderorobio/proyecto-so-g09)
+[Volver al inicio](index.html) | [Ver repositorio](https://github.com/jaiderorobio/proyecto-so-g09)
 
 ---
 
@@ -256,7 +256,7 @@ Con estas actividades reforcé los conocimientos sobre Linux y adquirí más exp
 
 ---
 
-[⬅ Volver al inicio](index.html) | [Ver repositorio en GitHub](https://github.com/jaiderorobio/proyecto-so-g09)
+
 
 **Jaider Stiven Valencia Orobio**  
 Universidad del Valle — Sede Yumbo
