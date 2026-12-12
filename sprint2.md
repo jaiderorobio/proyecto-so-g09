@@ -246,6 +246,14 @@ docker system df
 
 ---
 
+## Video de sustentación
+
+En el siguiente video se presenta la demostración y sustentación del trabajo realizado durante el Sprint 2.
+
+[Ver video de sustentación – Sprint 2](https://youtu.be/opGzMmbgu3M)
+
+
+
 ## Conclusión
 
 Durante este segundo sprint pude practicar diferentes tareas de administración de sistemas Linux. Aprendí a configurar usuarios, grupos y permisos, controlar conexiones mediante el firewall, establecer conexiones SSH y administrar procesos.
