@@ -246,12 +246,19 @@ docker system df
 
 ---
 
-## Video de sustentación
+## Video de demostración del Sprint 2
 
-En el siguiente video se presenta la demostración y sustentación del trabajo realizado durante el Sprint 2.
+**Duración:** 4 minutos 
 
-[Ver video de sustentación – Sprint 2](https://youtu.be/opGzMmbgu3M)
+**Estudiante:** Jaider Stiven Valencia Orobio.
 
+**Enlace:** [**Ver video de demostración del Sprint 2**](https://youtu.be/opGzMmbgu3M)
+
+En este video muestro el desarrollo de los ocho puntos del Sprint 2, incluyendo la administración de usuarios y permisos, la configuración del firewall, las conexiones SSH, los scripts en Bash, la administración de procesos y la instalación y funcionamiento de Docker.
+
+### Reproducir video
+
+[Sprint 2 - Sistemas Operativos - Grupo 09](https://www.youtube.com/embed/opGzMmbgu3M)
 
 
 ## Conclusión
