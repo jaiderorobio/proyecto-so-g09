@@ -7,7 +7,7 @@
 **Código:** YD09-WFJG  
 **Periodo:** 2026-2
 
-[Volver al inicio](index.html) | [Ver repositorio](https://github.com/jaiderorobio/proyecto-so-g09)
+[⬅ Volver al inicio](index.html) | [Ver repositorio](https://github.com/jaiderorobio/proyecto-so-g09)
 
 ---
 
@@ -98,4 +98,165 @@ sudo ufw allow 8080/tcp
 
 ## 4. Llave SSH y actualización
 
-Se generó un par de llaves SSH desde la máquina virtual gráfica Manjaro. Después se copió la llave pública a Ubuntu Server y se comprobó que era posible establecer una conexión sin ingresar la contraseña. También se actualizaron los paquetes del
+Se generó un par de llaves SSH desde la máquina virtual gráfica Manjaro. Después se copió la llave pública a Ubuntu Server y se comprobó que era posible establecer una conexión sin ingresar la contraseña. También se actualizaron los paquetes del sistema y se verificó la versión del kernel instalado.
+
+**Comandos utilizados:**
+
+```bash
+ssh-keygen -t ed25519 -C "jaider-g09"
+ssh-copy-id jaider@192.168.56.20
+ssh jaider@192.168.56.20
+sudo apt update
+sudo apt upgrade -y
+uname -r
+```
+
+**Evidencias:**
+
+![Punto 4 - SSH sin contraseña](<consola/Punto4_Captura1_SSH_Sin_Contrasena.png>)
+
+![Punto 4 - Kernel actualizado](<consola/Punto4_Captura2_Kernel_Actualizado.png>)
+
+---
+
+## 5. Script gráfico
+
+En Manjaro se desarrolló un script en Bash llamado `gestionar_archivos.sh`, diseñado para gestionar archivos mediante un menú de opciones.
+
+El programa permite mostrar los archivos de una carpeta, crear un archivo y consultar la fecha y hora del sistema. Para su desarrollo se utilizaron funciones, condicionales `if`, ciclos y comentarios.
+
+También se creó un lanzador con extensión `.desktop` para ejecutar el programa desde el menú de aplicaciones.
+
+**Archivo:** `gestionar_archivos.sh`
+
+**Evidencias:**
+
+![Punto 5 - Código Bash](<consola/Punto5_Captura1_Codigo_Bash.png>)
+
+![Punto 5 - Programa gráfico](<consola/Punto5_Captura2_Programa_Grafico.png>)
+
+---
+
+## 6. Script de consola
+
+En Ubuntu Server se desarrolló un script de Bash llamado `respaldo.sh`, cuya función es realizar copias de seguridad del directorio `/srv/proyecto`.
+
+El programa recibe un argumento opcional para asignar el nombre del respaldo, valida los argumentos ingresados, crea un archivo comprimido y muestra mensajes indicando si la operación se realizó correctamente. Cuando ocurre un error, devuelve un código de salida distinto de cero.
+
+**Archivo:** `respaldo.sh`
+
+**Comandos utilizados:**
+
+```bash
+bash -n /srv/proyecto/respaldo.sh
+chmod +x /srv/proyecto/respaldo.sh
+/srv/proyecto/respaldo.sh prueba_sprint2
+tar -tzf /tmp/respaldos/prueba_sprint2.tar.gz | head
+```
+
+También se comprobó la validación de errores utilizando más argumentos de los permitidos.
+
+**Evidencias:**
+
+![Punto 6 - Código del respaldo](<consola/Punto6_Captura1_Codigo_Respaldo.png>)
+
+![Punto 6 - Respaldo funcionando](<consola/Punto6_Captura2_Respaldo_Funcionando.png>)
+
+![Punto 6 - Validación de errores](<consola/Punto6_Captura3_Validacion_Error.png>)
+
+---
+
+## 7. Administración de procesos
+
+Se utilizaron diferentes comandos para consultar y administrar los procesos del sistema Linux.
+
+Se revisaron los procesos mediante `ps`, `top`, `pstree` y `pgrep`. También se realizaron pruebas de finalización de procesos con `kill` y `pkill`, y se modificó la prioridad de ejecución utilizando `nice` y `renice`.
+
+Además, se identificaron los estados de procesos R (ejecución), S (suspendible), T (detenido) y Z (zombi). Finalmente, se consultó información del sistema mediante el directorio `/proc`.
+
+**Comandos utilizados:**
+
+```bash
+ps aux
+top
+pstree -p
+pgrep -a sleep
+kill
+pkill
+nice
+renice
+ps -o pid,ppid,stat,cmd
+ls /proc
+cat /proc/cpuinfo
+cat /proc/meminfo
+```
+
+**Evidencias:**
+
+![Punto 7 - Árbol de procesos](<consola/Punto7_Captura1_Arbol_Procesos.png>)
+
+![Punto 7 - Pgrep](<consola/Punto7_Captura2_Pgrep.png>)
+
+![Punto 7 - Top](<consola/Punto7_Captura3_Top.png>)
+
+![Punto 7 - Estado S](<consola/Punto7_Captura4_Estado_S.png>)
+
+![Punto 7 - Estado T](<consola/Punto7_Captura5_Estado_T.png>)
+
+![Punto 7 - Estado R](<consola/Punto7_Captura6_Estado_R.png>)
+
+![Punto 7 - Estado Z](<consola/Punto7_Captura7_Estado_Z.png>)
+
+![Punto 7 - Nice y Renice](<consola/Punto7_Captura8_Nice_Renice.png>)
+
+![Punto 7 - Información de Proc](<consola/Punto7_Captura9_Informacion_Proc.png>)
+
+---
+
+## 8. Docker Engine
+
+Se instaló Docker Engine en Ubuntu Server utilizando el repositorio oficial de Docker. Se habilitó el servicio para que iniciara automáticamente y se agregó el usuario `jaider` al grupo `docker` para poder ejecutar comandos sin utilizar `sudo`.
+
+Se verificó el funcionamiento de Docker ejecutando el contenedor de prueba `hello-world`. También se consultó la versión instalada y se revisó la información relacionada con el almacenamiento de Docker.
+
+**Comandos utilizados:**
+
+```bash
+sudo systemctl enable --now docker
+sudo usermod -aG docker jaider
+docker run hello-world
+docker --version
+docker info
+docker system df
+```
+
+**Evidencias:**
+
+![Punto 8 - Docker activo](<consola/Punto8_Captura1_Docker_Activo.png>)
+
+![Punto 8 - Docker sin sudo](<consola/Punto8_Captura2_Docker_Sin_Sudo.png>)
+
+![Punto 8 - Hello World](<consola/Punto8_Captura3_Hello_World.png>)
+
+![Punto 8 - Versión de Docker](<consola/Punto8_Captura4_Version_Docker.png>)
+
+![Punto 8 - Almacenamiento](<consola/Punto8_Captura5_Almacenamiento.png>)
+
+![Punto 8 - Almacenamiento adicional](<consola/Punto8_Captura5.1_Almacenamiento.png>)
+
+---
+
+## Conclusión
+
+Durante este segundo sprint pude practicar diferentes tareas de administración de sistemas Linux. Aprendí a configurar usuarios, grupos y permisos, controlar conexiones mediante el firewall, establecer conexiones SSH y administrar procesos.
+
+También desarrollé scripts en Bash para automatizar tareas y trabajé con Docker Engine para conocer su instalación y funcionamiento.
+
+Con estas actividades reforcé los conocimientos sobre Linux y adquirí más experiencia utilizando la terminal y administrando servicios.
+
+---
+
+[⬅ Volver al inicio](index.html) | [Ver repositorio en GitHub](https://github.com/jaiderorobio/proyecto-so-g09)
+
+**Jaider Stiven Valencia Orobio**  
+Universidad del Valle — Sede Yumbo
