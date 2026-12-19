@@ -14,7 +14,7 @@
 
 En este sprint se realizó la planeación inicial del proyecto de Sistemas Operativos. Se creó el repositorio público en GitHub y se organizaron los documentos necesarios para definir las actividades, las distribuciones de Linux y la planificación de los siguientes sprints.
 
-## 1. Repositorio del proyecto
+## Paso 1. Tener una cuenta y un repositorio público
 
 Se creó el repositorio público en GitHub para almacenar los archivos, las evidencias y el desarrollo de las actividades del proyecto.
 
@@ -22,27 +22,47 @@ Se creó el repositorio público en GitHub para almacenar los archivos, las evid
 
 ![Comprobar que quedó bien](img/Comprobar%20que%20quedó%20bien.png)
 
-## 2. Plan de trabajo
+## Paso 2. Crear el primer archivo
 
-Se elaboró el documento de planificación, donde se organizaron las actividades del proyecto, las responsabilidades y las fechas establecidas para cada sprint.
-
-**Archivo:** [Consultar plan de trabajo](plan/plan-de-trabajo.md)
+En el repositorio se seleccionó la opción para crear un archivo nuevo dentro de la carpeta `plan`.
 
 ![Crear el primer archivo](img/Crear%20el%20primer%20archivo.png)
 
+## Paso 3. Escribir el nombre y el contenido
+
+Se escribió el nombre `plan/plan-de-trabajo.md` y se agregó el contenido correspondiente al documento de planificación.
+
+**Archivo:** [Consultar plan de trabajo](plan/plan-de-trabajo.md)
+
 ![Escribir el nombre y el contenido](img/Escribir%20el%20nombre%20y%20el%20contenido.png)
+
+## Paso 4. Guardar el archivo (commit)
+
+Se guardaron los cambios mediante la opción **Commit changes**, dejando registrado el archivo en el repositorio.
 
 ![Guardar el archivo (commit)](img/Guardar%20el%20archivo%20(commit).png)
 
-## 3. Ficha de versión
+## Paso 5. Repetir con la ficha de versión
 
-Se elaboró la ficha de versión para registrar las distribuciones de Linux seleccionadas y sus características.
+Se realizó el mismo procedimiento para crear el archivo `plan/ficha-version.md`, donde se registraron las distribuciones seleccionadas para el proyecto.
 
 **Archivo:** [Consultar ficha de versión](plan/ficha-version.md)
 
 ![Repetir con la ficha de versión](img/Repetir%20con%20la%20ficha%20de%20version.png)
 
-## 4. Distribuciones seleccionadas
+## Paso 6. Comprobar que quedó bien
+
+Se verificó la carpeta `plan` del repositorio y se comprobó que contiene los dos documentos: `plan-de-trabajo.md` y `ficha-version.md`.
+
+![Comprobar que quedo bien2](img/Comprobar%20que%20quedo%20bien2.png)
+
+## Paso 7. Entregar el enlace
+
+Se deja el enlace del repositorio público para su revisión y entrega en el campus virtual.
+
+**Repositorio:** [https://github.com/jaiderorobio/proyecto-so-g09](https://github.com/jaiderorobio/proyecto-so-g09)
+
+## Distribuciones seleccionadas
 
 | Distribución | Uso en el proyecto |
 |---|---|
@@ -52,22 +72,9 @@ Se elaboró la ficha de versión para registrar las distribuciones de Linux sele
 
 Fedora se seleccionó como imagen base para las actividades de Docker, por lo que no se instaló como una tercera máquina virtual.
 
-## 5. Organización del proyecto
-
-El proyecto se organizó en diferentes etapas para desarrollar progresivamente las actividades:
+## Organización del proyecto
 
 - **Sprint 0:** planeación y selección de distribuciones.
 - **Sprint 1:** instalación y configuración de máquinas virtuales.
 - **Sprint 2:** actividades correspondientes a la segunda etapa del proyecto.
 - **Sprint 3:** Docker, Kubernetes y cierre del proyecto.
-
-## 6. Verificación y entrega del repositorio
-
-Se comprobó que el repositorio contiene los dos documentos de planeación dentro de la carpeta `plan`.
-
-![Comprobar que quedo bien2](img/Comprobar%20que%20quedo%20bien2.png)
-
-**Enlace del repositorio:** [proyecto-so-g09](https://github.com/jaiderorobio/proyecto-so-g09)
-
-El repositorio se deja disponible para su revisión y entrega en el campus virtual.
-
