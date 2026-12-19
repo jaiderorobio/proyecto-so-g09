@@ -55,6 +55,10 @@ docker images
 
 ### Evidencias
 
+**Dockerfile publicado en GitHub:**
+
+![Dockerfile en GitHub](consola/sprint3-01-dockerfile-github.png)
+
 **Construcción de la imagen Fedora:**
 
 ![Construcción de la imagen Fedora](consola/sprint3-docker-build-fedora.png)
@@ -277,6 +281,10 @@ El Deployment administra las réplicas mediante un ReplicaSet. Cuando se elimina
 
 ![Archivo YAML de Kubernetes](consola/sprint3-kubernetes-archivo-yaml.png)
 
+**Nodos del clúster Minikube:**
+
+![Nodos de Kubernetes](consola/sprint3-02-kubernetes-nodes.png)
+
 **Despliegue inicial de Fedora con dos réplicas:**
 
 ![Dos réplicas Fedora](consola/sprint3-kubernetes-fedora-2-replicas.png)
@@ -287,15 +295,19 @@ El Deployment administra las réplicas mediante un ReplicaSet. Cuando se elimina
 
 **Despliegue de Fedora con cuatro réplicas:**
 
-![Cuatro réplicas Fedora](consola/sprint3-kubernetes-fedora-4-replicas.png)
+![Cuatro réplicas Fedora](consola/sprint3-04-kubernetes-4-pods.png)
+
+**Información del Deployment y sus réplicas:**
+
+![Detalle del Deployment](consola/sprint3-07-kubernetes-deployment.png)
 
 **Servicio de Kubernetes para Fedora:**
 
-![Servicio Fedora](consola/sprint3-kubernetes-fedora-servicio.png)
+![Servicio Fedora](consola/sprint3-06-kubernetes-servicio.png)
 
 **Recuperación automática del Pod:**
 
-![Recuperación automática](consola/sprint3-kubernetes-fedora-recuperacion-pod.png)
+![Recuperación automática](consola/sprint3-05-kubernetes-recuperacion.png)
 
 ## 5. Sitio web del proyecto
 
@@ -323,16 +335,18 @@ Para el desarrollo del proyecto se utilizaron las siguientes distribuciones:
 
 La información de las versiones y la ficha de verificación se encuentra documentada en el archivo `ficha-version.md`.
 
-### Comparación de las distribuciones utilizadas
+### Comparación de los instaladores de las distribuciones
 
 | Característica | Manjaro | Ubuntu Server | Fedora |
 |---|---|---|---|
-| Tipo de sistema | GNU/Linux | GNU/Linux | GNU/Linux |
-| Entorno utilizado | Gráfico XFCE | Consola | Imagen de contenedor |
+| Instalador | Calamares | Subiquity | Anaconda |
+| Interfaz | Gráfica | Texto | Gráfica o texto |
+| Configuración del disco | Particionado manual o automático | Particionado guiado o manual | Particionado automático o personalizado |
+| Configuración de usuario | Durante la instalación | Durante la instalación | Durante la instalación |
+| Selección de software | Entorno y paquetes disponibles | Paquetes y servicios del servidor | Software y componentes del sistema |
 | Gestor de paquetes | Pacman | APT | DNF |
-| Instalación de programas | Repositorios de Manjaro | Repositorios de Ubuntu | Repositorios de Fedora |
-| Interfaz de trabajo | Escritorio gráfico | Línea de comandos | Línea de comandos en el contenedor |
-| Uso en el proyecto | Máquina virtual gráfica | Máquina virtual de consola | Imagen personalizada de Docker |
+
+**Nota:** La comparación del instalador de Fedora es informativa, ya que en este proyecto Fedora se utilizó como imagen base de Docker y no se instaló en una máquina virtual.
 
 ### Organización de las páginas
 
@@ -363,6 +377,10 @@ Se utilizó el archivo `codigo_sprint3.txt` en las máquinas virtuales para iden
 **Código de identificación del Sprint 3:**
 
 ![Código de identificación](consola/sprint3-codigo-identificacion.png)
+
+**Código y fecha en Ubuntu Server:**
+
+![Código y fecha en Ubuntu](consola/sprint3-03-codigo-fecha-ubuntu.png)
 
 **Código y fecha en la máquina gráfica:**
 
