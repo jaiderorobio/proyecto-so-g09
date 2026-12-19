@@ -24,7 +24,7 @@ Se creó el repositorio público en GitHub para almacenar los archivos, las evid
 
 ## Paso 2. Crear el primer archivo
 
-En el repositorio se seleccionó la opción para crear un archivo nuevo dentro de la carpeta `plan`.
+En el repositorio se seleccionó la opción **Add file** y luego **Create new file** para crear el primer documento.
 
 ![Crear el primer archivo](img/Crear%20el%20primer%20archivo.png)
 
