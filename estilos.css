@@ -128,7 +128,8 @@ a:hover {
 /* Botones para entrar a los Sprints */
 
 a[href$="sprint1.html"],
-a[href$="sprint2.html"] {
+a[href$="sprint2.html"],
+a[href$="sprint3.html"] {
   display: inline-block;
   background: linear-gradient(110deg, var(--rojo), #8a2850);
   color: white !important;
@@ -140,7 +141,8 @@ a[href$="sprint2.html"] {
 }
 
 a[href$="sprint1.html"]:hover,
-a[href$="sprint2.html"]:hover {
+a[href$="sprint2.html"]:hover,
+a[href$="sprint3.html"]:hover {
   background: var(--azul);
   transform: translateY(-2px);
 }
