@@ -48,13 +48,13 @@ Se realizó el mismo procedimiento para crear el archivo `plan/ficha-version.md`
 
 **Archivo:** [Consultar ficha de versión](plan/ficha-version.md)
 
-![Repetir con la ficha de versión](img/Repetir%20con%20la%20ficha%20de%20version.png)
+![Repetir con la ficha de versión](https://github.com/jaiderorobio/proyecto-so-g09/raw/main/img/Repetir%20con%20la%20ficha%20de%20version.png)
 
 ## Paso 6. Comprobar que quedó bien
 
 Se verificó la carpeta `plan` del repositorio y se comprobó que contiene los dos documentos: `plan-de-trabajo.md` y `ficha-version.md`.
 
-![Comprobar que quedo bien2](img/Comprobar%20que%20quedo%20bien2.png)
+![Comprobar que quedo bien2](https://github.com/jaiderorobio/proyecto-so-g09/raw/main/img/Comprobar%20que%20quedo%20bien2.png)
 
 ## Paso 7. Entregar el enlace
 
