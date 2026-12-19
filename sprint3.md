@@ -367,7 +367,7 @@ Durante el desarrollo de este proyecto pude aprender y practicar diferentes conc
 
 ### Declaración de uso de inteligencia artificial
 
-Se utilizó inteligencia artificial como apoyo para organizar la documentación, consultar conceptos y orientar algunos procedimientos. Las actividades prácticas, los comandos, las configuraciones y las evidencias corresponden al trabajo desarrollado durante el proyecto.
+Se utilizó inteligencia artificial como apoyo para consultar conceptos y orientar algunos procedimientos, los comandos, las configuraciones y las evidencias corresponden al trabajo desarrollado durante el proyecto.
 
 ## Código de identificación del Sprint 3
 
