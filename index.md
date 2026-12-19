@@ -54,6 +54,17 @@ También realicé pruebas para comprobar el funcionamiento de los servicios y do
 
 ---
 
+## Sprint 3 — Cierre: Docker y Kubernetes
+
+En este sprint trabajé con la construcción de una imagen personalizada de Fedora, la creación y administración de contenedores Docker, la publicación de la imagen en Docker Hub y el despliegue de aplicaciones utilizando Kubernetes con Minikube.
+
+También realicé pruebas de ejecución, escalado de réplicas y recuperación automática de Pods, documentando el proceso mediante capturas de pantalla.
+
+### Ver documentación del Sprint 3
+
+[**ENTRAR AL SPRINT 3**]((sprint3.html)
+
+
 ## Evidencias del proyecto
 
 - [Capturas de Manjaro](https://github.com/jaiderorobio/proyecto-so-g09/tree/main/grafico)
