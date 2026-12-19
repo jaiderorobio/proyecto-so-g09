@@ -1,3 +1,4 @@
+
 /* PROYECTO SISTEMAS OPERATIVOS — GRUPO 09 */
 
 :root {
@@ -20,28 +21,88 @@ body {
   line-height: 1.75;
 }
 
-/* Encabezado del tema de GitHub Pages */
+/* ENCABEZADO SUPERIOR DE GITHUB PAGES */
+
 .page-header {
   background: linear-gradient(
-    125deg,
-    #101d35 0%,
-    #193554 55%,
-    #642d50 100%
+    120deg,
+    #2763a5 0%,
+    #168d9b 60%,
+    #b83e64 100%
   ) !important;
+  padding: 55px 20px !important;
+  text-align: center;
 }
 
-/* Títulos principales */
-h1 {
-  background: linear-gradient(125deg, #101d35, #244465);
-  color: white !important;
-  padding: 38px 32px;
+/* Título y nombre del proyecto en el encabezado */
+
+.page-header h1,
+.page-header .project-name {
+  background: transparent !important;
+  box-shadow: none !important;
+  border: none !important;
+  padding: 0 !important;
+  margin: 0 auto 15px !important;
+  color: #ffffff !important;
+  border-radius: 0 !important;
+}
+
+/* Ocultar etiqueta en el encabezado superior */
+
+.page-header h1::before {
+  display: none !important;
+  content: none !important;
+}
+
+/* Subtítulo del encabezado */
+
+.page-header h2,
+.page-header .project-tagline {
+  background: transparent !important;
+  border: none !important;
+  padding: 0 !important;
+  margin: 10px auto 25px !important;
+  color: #eafaff !important;
+}
+
+/* Botón de GitHub */
+
+.page-header .btn {
+  background: rgba(255, 255, 255, 0.16) !important;
+  border: 1px solid rgba(255, 255, 255, 0.55) !important;
+  border-radius: 10px !important;
+  color: #ffffff !important;
+  padding: 12px 25px !important;
+}
+
+/* CONTENEDOR DE LA DOCUMENTACIÓN */
+
+.main-content {
+  max-width: 1250px !important;
+  width: calc(100% - 48px) !important;
+  margin: 30px auto !important;
+  padding: 45px 55px !important;
+  box-sizing: border-box;
+  background: #ffffff;
   border-radius: 18px;
+  box-shadow: 0 10px 35px rgba(16, 29, 53, 0.08);
+}
+
+/* TÍTULO PRINCIPAL DE CADA SPRINT */
+
+.main-content h1 {
+  background: linear-gradient(125deg, #101d35, #244465) !important;
+  color: white !important;
+  padding: 38px 32px !important;
+  border-radius: 18px !important;
   font-weight: 750;
   letter-spacing: -0.5px;
-  box-shadow: 0 12px 30px rgba(16, 29, 53, 0.18);
+  box-shadow: 0 12px 30px rgba(16, 29, 53, 0.18) !important;
 }
 
-h1::before {
+/* Etiqueta del título principal */
+
+.main-content h1::before {
   content: "SO / GRUPO 09";
   display: block;
   width: fit-content;
@@ -56,7 +117,8 @@ h1::before {
   letter-spacing: 2px;
 }
 
-/* Títulos de secciones */
+/* TÍTULOS DE SECCIONES */
+
 h2 {
   color: var(--azul) !important;
   border-left: 5px solid var(--rojo);
@@ -66,17 +128,36 @@ h2 {
   font-weight: 700;
 }
 
+.main-content h2 {
+  margin-top: 55px;
+  margin-bottom: 25px;
+}
+
+/* SUBTÍTULOS */
+
 h3 {
   color: #176c82 !important;
   margin-top: 30px;
 }
 
-/* Párrafos */
+.main-content h3 {
+  margin-top: 40px;
+  margin-bottom: 18px;
+  padding-bottom: 10px;
+  font-size: 23px;
+  font-weight: 700;
+  color: #193554 !important;
+  border-bottom: 2px solid #e4e9f1;
+}
+
+/* PÁRRAFOS */
+
 p {
   line-height: 1.85;
 }
 
-/* Tablas */
+/* TABLAS */
+
 table {
   display: table;
   width: 100%;
@@ -104,7 +185,8 @@ table tr:nth-child(even) td {
   background: #f0f5fa;
 }
 
-/* Capturas del proyecto */
+/* IMÁGENES DE LAS EVIDENCIAS */
+
 img {
   display: block;
   max-width: 100%;
@@ -115,7 +197,21 @@ img {
   box-shadow: 0 10px 30px rgba(16, 29, 53, 0.14);
 }
 
-/* Enlaces */
+.main-content img {
+  display: block;
+  width: 100%;
+  max-width: 1050px;
+  height: auto;
+  margin: 22px auto 45px;
+  padding: 0;
+  background: #ffffff;
+  border: 1px solid #dce3ec;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(16, 29, 53, 0.12);
+}
+
+/* ENLACES */
+
 a {
   color: #087a92;
   font-weight: 600;
@@ -125,7 +221,7 @@ a:hover {
   color: var(--rojo);
 }
 
-/* Botones para entrar a los Sprints */
+/* BOTONES PARA ENTRAR A LOS SPRINTS */
 
 a[href$="sprint1.html"],
 a[href$="sprint2.html"],
@@ -147,7 +243,8 @@ a[href$="sprint3.html"]:hover {
   transform: translateY(-2px);
 }
 
-/* Comandos de Linux */
+/* COMANDOS DE LINUX */
+
 pre {
   background: #101d35 !important;
   color: #e6f4ff !important;
@@ -160,17 +257,26 @@ pre code {
   color: #e6f4ff !important;
 }
 
-/* Separadores */
+/* SEPARADORES */
+
 hr {
   border: none;
   border-top: 1px solid #dce3ec;
   margin: 36px 0;
 }
 
-/* Adaptación a celulares */
+/* ADAPTACIÓN PARA CELULARES */
+
 @media (max-width: 700px) {
-  h1 {
-    padding: 25px 18px;
+  .main-content {
+    width: calc(100% - 20px) !important;
+    padding: 22px 15px !important;
+    margin: 10px auto !important;
+    border-radius: 10px;
+  }
+
+  .main-content h1 {
+    padding: 25px 18px !important;
     font-size: 27px;
   }
 
@@ -186,63 +292,6 @@ hr {
   table td {
     padding: 9px;
   }
-}
-/* MEJORAR EL ESPACIO DE LA DOCUMENTACIÓN */
-
-.main-content {
-  max-width: 1250px !important;
-  width: calc(100% - 48px) !important;
-  margin: 30px auto !important;
-  padding: 45px 55px !important;
-  box-sizing: border-box;
-  background: #ffffff;
-  border-radius: 18px;
-  box-shadow: 0 10px 35px rgba(16, 29, 53, 0.08);
-}
-
-/* IMÁGENES DE LAS EVIDENCIAS */
-
-.main-content img {
-  display: block;
-  width: 100%;
-  max-width: 1050px;
-  height: auto;
-  margin: 22px auto 45px;
-  padding: 0;
-  background: #ffffff;
-  border: 1px solid #dce3ec;
-  border-radius: 12px;
-  box-shadow: 0 8px 24px rgba(16, 29, 53, 0.12);
-}
-
-/* MEJORAR LOS SUBTÍTULOS */
-
-.main-content h3 {
-  margin-top: 40px;
-  margin-bottom: 18px;
-  padding-bottom: 10px;
-  font-size: 23px;
-  font-weight: 700;
-  color: #193554 !important;
-  border-bottom: 2px solid #e4e9f1;
-}
-
-/* SEPARACIÓN ENTRE LAS SECCIONES */
-
-.main-content h2 {
-  margin-top: 55px;
-  margin-bottom: 25px;
-}
-
-/* ADAPTACIÓN PARA PANTALLAS PEQUEÑAS */
-
-@media (max-width: 700px) {
-  .main-content {
-    width: calc(100% - 20px) !important;
-    padding: 22px 15px !important;
-    margin: 10px auto !important;
-    border-radius: 10px;
-  }
 
   .main-content img {
     width: 100%;
@@ -252,64 +301,4 @@ hr {
   .main-content h3 {
     font-size: 19px;
   }
-}
-/* CORRECCIÓN DEL ENCABEZADO */
-
-.page-header {
-  background: linear-gradient(
-    120deg,
-    #2763a5 0%,
-    #168d9b 60%,
-    #b83e64 100%
-  ) !important;
-
-  padding: 55px 20px !important;
-  text-align: center;
-}
-
-/* Quitar el recuadro oscuro del título superior */
-
-.page-header h1,
-.page-header .project-name {
-  background: transparent !important;
-  box-shadow: none !important;
-  border: none !important;
-  padding: 0 !important;
-  margin: 0 auto 15px !important;
-  color: #ffffff !important;
-  border-radius: 0 !important;
-}
-
-/* Quitar la etiqueta del título superior */
-
-.page-header h1::before {
-  display: none !important;
-}
-
-/* Corregir el subtítulo */
-
-.page-header h2,
-.page-header .project-tagline {
-  background: transparent !important;
-  border: none !important;
-  padding: 0 !important;
-  margin: 10px auto 25px !important;
-  color: #eafaff !important;
-}
-
-/* Mejorar el botón de GitHub */
-
-.page-header .btn {
-  background: rgba(255, 255, 255, 0.16) !important;
-  border: 1px solid rgba(255, 255, 255, 0.55) !important;
-  border-radius: 10px !important;
-  color: #ffffff !important;
-  padding: 12px 25px !important;
-}
-
-/* Título principal dentro del documento */
-
-.main-content h1 {
-  background: linear-gradient(120deg, #2763a5, #168d9b) !important;
-  color: white !important;
 }
