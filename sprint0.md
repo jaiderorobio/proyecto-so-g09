@@ -20,8 +20,7 @@ Se creó el repositorio público en GitHub para almacenar los archivos, las evid
 
 **Repositorio:** [proyecto-so-g09](https://github.com/jaiderorobio/proyecto-so-g09)
 
-![Comprobar que quedo bien](https://raw.githubusercontent.com/jaiderorobio/proyecto-so-g09/main/img/Comprobar%20que%20quedo%20bien.png)
-
+![Comprobar que quedó bien](img/Comprobar%20que%20qued%C3%B3%20bien.png)
 ## Paso 2. Crear el primer archivo
 
 En el repositorio se seleccionó la opción **Add file** y luego **Create new file** para crear el primer documento.
