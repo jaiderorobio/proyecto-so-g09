@@ -391,9 +391,11 @@ Se utilizó el archivo `codigo_sprint3.txt` en las máquinas virtuales para iden
 
 ## Video de sustentación
 
-El video de sustentación debe mostrar el desarrollo del sprint, las actividades realizadas y las evidencias correspondientes, con una duración máxima de cinco minutos y la participación del estudiante.
+El video presenta el desarrollo del Sprint 3, las actividades realizadas y las evidencias correspondientes.
 
-**Enlace del video:** Pendiente de agregar.
+**Enlace del video:**
+
+[Ver sustentación del Sprint 3 – Jaider Valencia](https://youtu.be/0flkdnCuyUI)
 
 ## Archivos del repositorio
 
