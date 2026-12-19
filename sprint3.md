@@ -8,11 +8,11 @@
 
 [Volver al inicio](index.md)
 
----
-
 ## Introducción
 
-En este sprint se trabajó con Docker y Kubernetes para construir una imagen personalizada basada en Fedora, crear y administrar contenedores, publicar la imagen en Docker Hub y realizar un despliegue utilizando Minikube. También se realizaron pruebas para comprobar el funcionamiento de los contenedores, la administración de réplicas y la recuperación automática de los Pods. Finalmente, se organizaron los archivos y las evidencias en el repositorio del proyecto.
+En este sprint se trabajó con Docker y Kubernetes para construir una imagen personalizada basada en Fedora, crear y administrar contenedores, publicar la imagen en Docker Hub y realizar un despliegue utilizando Minikube.
+
+También se realizaron pruebas para comprobar el funcionamiento de los contenedores, la administración de réplicas y la recuperación automática de los Pods. Finalmente, se organizaron los archivos y las evidencias en el repositorio del proyecto.
 
 ## 1. Dockerfile
 
@@ -20,7 +20,9 @@ Se creó un Dockerfile utilizando Fedora 45 como imagen base. Se instalaron herr
 
 El archivo se encuentra en el repositorio en la ruta `sprint3/Dockerfile`.
 
-**Contenido del Dockerfile:**
+**[Consultar el Dockerfile del Sprint 3](sprint3/Dockerfile)**
+
+### Contenido del Dockerfile
 
 ```dockerfile
 # Imagen base Fedora
@@ -44,18 +46,22 @@ WORKDIR /home/estudiante
 CMD ["sh"]
 ```
 
-**Comandos utilizados:**
+### Comandos utilizados
 
 ```bash
 docker build -t jsvalencia12/yd09-l8cc-fedora:1.0 sprint3/
 docker images
 ```
 
-**Evidencias:**
+### Evidencias
 
-![Dockerfile del Sprint 3](consola/sprint3-01-dockerfile.png)
+**Construcción de la imagen Fedora:**
 
 ![Construcción de la imagen Fedora](consola/sprint3-docker-build-fedora.png)
+
+**Imágenes disponibles en Docker:**
+
+![Docker images](consola/sprint3-punto1-docker-images.png)
 
 ## 2. Creación y administración del contenedor
 
@@ -73,7 +79,7 @@ También se utilizaron los comandos de Docker para consultar los contenedores, e
 | `docker rm` | Elimina un contenedor detenido. |
 | `docker inspect` | Muestra la configuración detallada. |
 
-**Comandos utilizados:**
+### Comandos utilizados
 
 ```bash
 docker run -it --name fedora-evidencia jsvalencia12/yd09-l8cc-fedora:1.0
@@ -85,26 +91,46 @@ docker stop fedora-evidencia
 docker rm fedora-evidencia
 ```
 
-Dentro del contenedor también se comprobó Git:
+Dentro del contenedor también se comprobó la instalación de Git y el usuario activo:
 
 ```bash
 whoami
 git --version
 ```
 
-**Evidencias:**
+### Evidencias
 
-![Ejecución del contenedor Fedora](consola/sprint3-docker-run-fedora.png)
+**Ejecución del contenedor:**
 
-![Comprobación de Git en Fedora](consola/sprint3-docker-fedora-git.png)
+![Docker run](consola/sprint3-punto2-docker-run.png)
 
-![Ejecución de comandos dentro del contenedor](consola/sprint3-docker-exec-fedora.png)
+**Listado de contenedores:**
 
-![Inspección del contenedor](consola/sprint3-docker-inspect-fedora.png)
+![Docker ps](consola/sprint3-punto2-docker-ps.png)
 
-![Registros del contenedor](consola/sprint3-docker-logs-fedora.png)
+**Ejecución de comandos dentro del contenedor:**
 
-![Detención del contenedor](consola/sprint3-docker-stop-fedora.png)
+![Docker exec](consola/sprint3-punto2-docker-exec.png)
+
+**Comprobación de Git y del usuario:**
+
+![Git y usuario Fedora](consola/sprint3-docker-fedora-git.png)
+
+**Registros del contenedor:**
+
+![Docker logs](consola/sprint3-punto2-docker-logs.png)
+
+**Inspección del contenedor:**
+
+![Docker inspect](consola/sprint3-punto2-docker-inspect.png)
+
+**Detención del contenedor:**
+
+![Docker stop](consola/sprint3-punto2-docker-stop.png)
+
+**Eliminación del contenedor:**
+
+![Docker rm](consola/sprint3-punto2-docker-rm.png)
 
 ## 3. Docker Hub
 
@@ -116,7 +142,13 @@ Después de publicarla, se eliminó la copia local para realizar nuevamente la d
 
 `jsvalencia12/yd09-l8cc-fedora:1.0`
 
-**Comandos utilizados:**
+**Repositorio público:**
+
+[Consultar imagen Fedora en Docker Hub](https://hub.docker.com/r/jsvalencia12/yd09-l8cc-fedora)
+
+El README de Docker Hub contiene la información de la imagen, la distribución base, las herramientas instaladas y el comando para descargarla.
+
+### Comandos utilizados
 
 ```bash
 docker push jsvalencia12/yd09-l8cc-fedora:1.0
@@ -124,19 +156,19 @@ docker rmi jsvalencia12/yd09-l8cc-fedora:1.0
 docker pull jsvalencia12/yd09-l8cc-fedora:1.0
 ```
 
-**Repositorio público de Docker Hub:**
+### Evidencias
 
-[Consultar imagen Fedora en Docker Hub](https://hub.docker.com/r/jsvalencia12/yd09-l8cc-fedora)
+**Publicación de la imagen en Docker Hub:**
 
-El README de Docker Hub contiene la información de la imagen, la distribución base, las herramientas instaladas y el comando para descargarla.
+![Docker push](consola/sprint3-punto3-docker-push.png)
 
-**Evidencias:**
+**Descarga de la imagen desde Docker Hub:**
 
-![Imagen local de Docker](consola/sprint3-docker-imagen-local.png)
+![Docker pull](consola/sprint3-punto3-docker-pull.png)
 
-![Publicación de la imagen en Docker Hub](consola/sprint3-docker-push-fedora.png)
+**README del repositorio en Docker Hub:**
 
-![Descarga de la imagen desde Docker Hub](consola/sprint3-docker-pull-fedora.png)
+![Docker Hub README](consola/sprint3-punto3-dockerhub-readme.png)
 
 ## 4. Kubernetes
 
@@ -148,7 +180,9 @@ En el archivo YAML se configuró el comando `sleep infinity` para mantener los c
 
 **Archivo:** `sprint3/kubernetes.yaml`
 
-**Configuración utilizada:**
+[Consultar el archivo Kubernetes](sprint3/kubernetes.yaml)
+
+### Configuración utilizada
 
 ```yaml
 apiVersion: apps/v1
@@ -184,23 +218,38 @@ spec:
       nodePort: 30279
 ```
 
-**Comandos utilizados:**
+### Comandos utilizados
+
+Iniciar Minikube:
 
 ```bash
 minikube start --driver=docker --memory=3072 --cpus=2
+```
 
+Consultar los nodos:
+
+```bash
 minikube kubectl -- get nodes
+```
 
+Aplicar la configuración:
+
+```bash
 minikube kubectl -- apply -f ~/sprint3/kubernetes.yaml
+```
 
+Consultar los Pods y el Deployment:
+
+```bash
 minikube kubectl -- get pods -o wide
-
 minikube kubectl -- get deployments
-
 minikube kubectl -- get services
+```
 
+Escalar el Deployment a cuatro réplicas:
+
+```bash
 minikube kubectl -- scale deployment fedora-deployment --replicas=4
-
 minikube kubectl -- get pods
 ```
 
@@ -208,7 +257,6 @@ Para verificar el funcionamiento de las herramientas dentro de los Pods se ejecu
 
 ```bash
 minikube kubectl -- exec NOMBRE_DEL_POD -- git --version
-
 minikube kubectl -- exec NOMBRE_DEL_POD -- whoami
 ```
 
@@ -216,27 +264,38 @@ También se eliminó uno de los Pods para comprobar su recuperación automática
 
 ```bash
 minikube kubectl -- delete pod NOMBRE_DEL_POD
-
 minikube kubectl -- get pods
 ```
 
-**Recuperación automática:**
+### Recuperación automática
 
 El Deployment administra las réplicas mediante un ReplicaSet. Cuando se elimina un Pod, el ReplicaSet detecta que falta una réplica y crea otro Pod para mantener la cantidad configurada.
 
-**Evidencias:**
+### Evidencias
 
-![Configuración del archivo YAML](consola/sprint3-kubernetes-archivo-yaml.png)
+**Configuración del archivo YAML:**
 
-![Despliegue inicial de Fedora](consola/sprint3-kubernetes-fedora-2-replicas.png)
+![Archivo YAML de Kubernetes](consola/sprint3-kubernetes-archivo-yaml.png)
 
-![Comprobación de Git y usuario dentro del Pod](consola/sprint3-kubernetes-fedora-git-usuario.png)
+**Despliegue inicial de Fedora con dos réplicas:**
 
-![Cuatro réplicas de Fedora](consola/sprint3-kubernetes-fedora-4-replicas.png)
+![Dos réplicas Fedora](consola/sprint3-kubernetes-fedora-2-replicas.png)
 
-![Servicio de Kubernetes para Fedora](consola/sprint3-kubernetes-fedora-servicio.png)
+**Comprobación de Git y usuario dentro del Pod:**
 
-![Recuperación automática del Pod](consola/sprint3-kubernetes-fedora-recuperacion-pod.png)
+![Git y usuario en Kubernetes](consola/sprint3-kubernetes-fedora-git-usuario.png)
+
+**Despliegue de Fedora con cuatro réplicas:**
+
+![Cuatro réplicas Fedora](consola/sprint3-kubernetes-fedora-4-replicas.png)
+
+**Servicio de Kubernetes para Fedora:**
+
+![Servicio Fedora](consola/sprint3-kubernetes-fedora-servicio.png)
+
+**Recuperación automática del Pod:**
+
+![Recuperación automática](consola/sprint3-kubernetes-fedora-recuperacion-pod.png)
 
 ## 5. Sitio web del proyecto
 
@@ -244,12 +303,13 @@ Se utilizó GitHub Pages para documentar el desarrollo del proyecto. El sitio co
 
 También se organizó el repositorio para mantener los archivos de configuración y las evidencias del trabajo.
 
-**Enlaces del proyecto:**
+### Enlaces del proyecto
 
 - [Repositorio público en GitHub](https://github.com/jaiderorobio/proyecto-so-g09)
 - [Sitio web del proyecto](https://jaiderorobio.github.io/proyecto-so-g09/)
-- [Archivo Dockerfile](https://github.com/jaiderorobio/proyecto-so-g09/blob/main/sprint3/Dockerfile)
-- [Archivo Kubernetes](https://github.com/jaiderorobio/proyecto-so-g09/blob/main/sprint3/kubernetes.yaml)
+- [Archivo Dockerfile](sprint3/Dockerfile)
+- [Archivo Kubernetes](sprint3/kubernetes.yaml)
+- [Ficha de versiones](ficha-version.md)
 
 ### Distribuciones y versiones
 
@@ -257,13 +317,13 @@ Para el desarrollo del proyecto se utilizaron las siguientes distribuciones:
 
 | Distribución | Uso en el proyecto |
 |---|---|
-| Manjaro | Máquina virtual con entorno gráfico. |
+| Manjaro | Máquina virtual con entorno gráfico XFCE. |
 | Ubuntu Server 26.04.1 LTS | Máquina virtual de consola. |
 | Fedora 45 | Distribución utilizada como imagen base de Docker. |
 
 La información de las versiones y la ficha de verificación se encuentra documentada en el archivo `ficha-version.md`.
 
-### Cuadro comparativo de las distribuciones
+### Comparación de las distribuciones utilizadas
 
 | Característica | Manjaro | Ubuntu Server | Fedora |
 |---|---|---|---|
@@ -294,15 +354,19 @@ Se utilizó inteligencia artificial como apoyo para organizar la documentación,
 
 ## Código de identificación del Sprint 3
 
-El código de identificación asignado para este sprint fue `YD09-L8CC`.
+El código de identificación asignado para este sprint fue **YD09-L8CC**.
 
 Se utilizó el archivo `codigo_sprint3.txt` en las máquinas virtuales para identificar el trabajo realizado, junto con la fecha y la información del usuario.
 
-**Evidencias:**
+### Evidencias
 
-![Código de identificación del Sprint 3](consola/sprint3-codigo-identificacion.png)
+**Código de identificación del Sprint 3:**
 
-![Código y fecha en la máquina gráfica](grafico/sprint3-codigo-y-fecha-grafica.png)
+![Código de identificación](consola/sprint3-codigo-identificacion.png)
+
+**Código y fecha en la máquina gráfica:**
+
+![Código y fecha en Manjaro](grafico/sprint3-codigo-y-fecha-grafica.png)
 
 ## Video de sustentación
 
@@ -318,9 +382,9 @@ Los archivos principales correspondientes al Sprint 3 son:
 - `sprint3/kubernetes.yaml`
 - `sprint3.md`
 
-## Commits del proyecto
+### Commits del proyecto
 
-Los archivos Dockerfile y Kubernetes se agregaron al repositorio mediante commits realizados en la rama `main`.
+Los archivos Dockerfile, Kubernetes y las evidencias se agregaron al repositorio mediante commits realizados en la rama `main`.
 
 ---
 
