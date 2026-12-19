@@ -62,7 +62,7 @@ También realicé pruebas de ejecución, escalado de réplicas y recuperación a
 
 ### Ver documentación del Sprint 3
 
-[**ENTRAR AL SPRINT 3**]((sprint3.html)
+[**ENTRAR AL SPRINT 3**](https://jaiderorobio.github.io/proyecto-so-g09/sprint3.html)
 
 
 ## Evidencias del proyecto
