@@ -364,7 +364,7 @@ El sitio web del proyecto cuenta con las siguientes páginas:
 
 | Integrante | Qué hizo | Commits |
 |---|---|---:|
-| Jaider Stiven Valencia Orobio | Realicé todas las actividades del Sprint 3: creé el Dockerfile, construí y administré los contenedores, publiqué la imagen en Docker Hub, configuré Kubernetes con Minikube, realicé las pruebas, organicé las evidencias, actualicé el sitio web y grabé el video de sustentación. | Más de 2 |
+| Jaider Stiven Valencia Orobio | Realicé todas las actividades del Sprint 3: creé el Dockerfile, construí y administré los contenedores, publiqué la imagen en Docker Hub, configuré Kubernetes con Minikube, realicé las pruebas, organicé las evidencias, actualicé el sitio web y grabé el video de sustentación. | Todo |
 
 ### Conclusión del integrante
 
