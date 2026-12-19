@@ -30,6 +30,18 @@ El objetivo es practicar la instalación, configuración y administración de si
 
 ---
 
+## Sprint 0 — Arranque y planeación
+
+En este sprint realicé la planeación inicial del proyecto, creé el repositorio público en GitHub y elaboré el plan de trabajo y la ficha de versión con las distribuciones seleccionadas.
+
+### Ver documentación del Sprint 0
+
+**[ENTRAR AL SPRINT 0](sprint0.html)**
+
+---
+
+
+
 ## Sprint 1 — Instalación y configuración de máquinas virtuales
 
 En el primer sprint instalé Manjaro Linux y Ubuntu Server en Oracle VirtualBox.
