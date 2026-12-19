@@ -1,5 +1,4 @@
-
-<link rel="stylesheet" href="estilos.css">
+ <link rel="stylesheet" href="estilos.css">
 
 # Sprint 0 · Arranque y planeación
 
@@ -21,17 +20,27 @@ Se creó el repositorio público en GitHub para almacenar los archivos, las evid
 
 **Repositorio:** [proyecto-so-g09](https://github.com/jaiderorobio/proyecto-so-g09)
 
+![Comprobar que quedó bien](img/Comprobar%20que%20quedó%20bien.png)
+
 ## 2. Plan de trabajo
 
 Se elaboró el documento de planificación, donde se organizaron las actividades del proyecto, las responsabilidades y las fechas establecidas para cada sprint.
 
 **Archivo:** [Consultar plan de trabajo](plan/plan-de-trabajo.md)
 
+![Crear el primer archivo](img/Crear%20el%20primer%20archivo.png)
+
+![Escribir el nombre y el contenido](img/Escribir%20el%20nombre%20y%20el%20contenido.png)
+
+![Guardar el archivo (commit)](img/Guardar%20el%20archivo%20(commit).png)
+
 ## 3. Ficha de versión
 
 Se elaboró la ficha de versión para registrar las distribuciones de Linux seleccionadas y sus características.
 
 **Archivo:** [Consultar ficha de versión](plan/ficha-version.md)
+
+![Repetir con la ficha de versión](img/Repetir%20con%20la%20ficha%20de%20version.png)
 
 ## 4. Distribuciones seleccionadas
 
@@ -52,6 +61,4 @@ El proyecto se organizó en diferentes etapas para desarrollar progresivamente l
 - **Sprint 2:** actividades correspondientes a la segunda etapa del proyecto.
 - **Sprint 3:** Docker, Kubernetes y cierre del proyecto.
 
-## Conclusión
-
-En el Sprint 0 se establecieron las bases para desarrollar el proyecto. Se creó el repositorio, se organizaron los documentos de planeación y se seleccionaron las distribuciones que se utilizarían durante las siguientes actividades. Esta organización permitió continuar con el desarrollo de los demás sprints de manera ordenada.
+![Com
