@@ -61,4 +61,13 @@ El proyecto se organizó en diferentes etapas para desarrollar progresivamente l
 - **Sprint 2:** actividades correspondientes a la segunda etapa del proyecto.
 - **Sprint 3:** Docker, Kubernetes y cierre del proyecto.
 
-![Com
+## 6. Verificación y entrega del repositorio
+
+Se comprobó que el repositorio contiene los dos documentos de planeación dentro de la carpeta `plan`.
+
+![Comprobar que quedo bien2](img/Comprobar%20que%20quedo%20bien2.png)
+
+**Enlace del repositorio:** [proyecto-so-g09](https://github.com/jaiderorobio/proyecto-so-g09)
+
+El repositorio se deja disponible para su revisión y entrega en el campus virtual.
+
