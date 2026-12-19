@@ -1,6 +1,7 @@
-<h1 style="background: linear-gradient(110deg, #2763a5, #168d9b, #b83e64); color: white; padding: 20px; border-radius: 12px; text-align: center;">
-Sprint 3 · Cierre
-</h1>
+<div style="background: linear-gradient(110deg, #2763a5, #168d9b, #b83e64); padding: 25px; border-radius: 12px; text-align: center;">
+  <h1 style="color: white; margin: 0;">Sprint 3 · Cierre</h1>
+</div>
+
 **Estudiante:** Jaider Stiven Valencia Orobio  
 **Grupo:** 09  
 **Código de identificación:** YD09-L8CC  
