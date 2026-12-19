@@ -20,7 +20,7 @@ Se creó el repositorio público en GitHub para almacenar los archivos, las evid
 
 **Repositorio:** [proyecto-so-g09](https://github.com/jaiderorobio/proyecto-so-g09)
 
-![Comprobar que quedo bien](https://raw.githubusercontent.com/jaiderorobio/proyecto-so-g09/main/img/Comprobar%20que%20quedo%20bien.png)
+![Comprobar que quedo bien](img/Comprobar%20que%20quedo%20bien.png)
 
 ## Paso 2. Crear el primer archivo
 
@@ -48,7 +48,7 @@ Se realizó el mismo procedimiento para crear el archivo `plan/ficha-version.md`
 
 **Archivo:** [Consultar ficha de versión](plan/ficha-version.md)
 
-![Repetir con la ficha de version](https://raw.githubusercontent.com/jaiderorobio/proyecto-so-g09/main/img/Repetir%20con%20la%20ficha%20de%20version.png)
+![Repetir con la ficha de versión](img/Repetir%20con%20la%20ficha%20de%20versi%C3%B3n.png)
 
 ## Paso 6. Comprobar que quedó bien
 
