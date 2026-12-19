@@ -1,3 +1,6 @@
+
+<link rel="stylesheet" href="estilos.css">
+
 # Sprint 3 · Cierre
 
 **Estudiante:** Jaider Stiven Valencia Orobio  
