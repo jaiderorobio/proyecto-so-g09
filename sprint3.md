@@ -1,5 +1,4 @@
-
-<link rel="stylesheet" href="estilos.css">
+ <link rel="stylesheet" href="estilos.css">
 
 # Sprint 3 · Cierre
 
@@ -361,13 +360,19 @@ El sitio web del proyecto cuenta con las siguientes páginas:
 - Sprint 2.
 - Sprint 3.
 
+### Lo que hice en este sprint
+
+| Integrante | Qué hizo | Commits |
+|---|---|---:|
+| Jaider Stiven Valencia Orobio | Realicé todas las actividades del Sprint 3: creé el Dockerfile, construí y administré los contenedores, publiqué la imagen en Docker Hub, configuré Kubernetes con Minikube, realicé las pruebas, organicé las evidencias, actualicé el sitio web y grabé el video de sustentación. | Más de 2 |
+
 ### Conclusión del integrante
 
 Durante el desarrollo de este proyecto pude aprender y practicar diferentes conceptos de sistemas operativos, virtualización, Docker y Kubernetes. En este último sprint aprendí a construir una imagen personalizada, publicarla en Docker Hub y utilizarla dentro de un clúster de Kubernetes. También comprendí cómo funcionan las réplicas y la recuperación automática de los Pods. Este trabajo me permitió fortalecer mis conocimientos mediante la práctica y documentar los procedimientos realizados.
 
 ### Declaración de uso de inteligencia artificial
 
-Se utilizó inteligencia artificial como apoyo para consultar conceptos y orientar algunos procedimientos, los comandos, las configuraciones y las evidencias corresponden al trabajo desarrollado durante el proyecto.
+Se utilizó inteligencia artificial como apoyo para consultar conceptos y orientar algunos procedimientos. Los comandos, las configuraciones y las evidencias corresponden al trabajo desarrollado durante el proyecto.
 
 ## Código de identificación del Sprint 3
 
