@@ -66,4 +66,4 @@ Se organizarán los archivos correspondientes a cada sprint, incluyendo document
 
 Las instalaciones, pruebas y demás actividades técnicas se realizarán en los sprints correspondientes.
 
-**Responsable:** Jaider Stiven Valencia Orobio.
+**Responsable:** Jaider Stiven Valencia Orobio
